@@ -1,18 +1,18 @@
-# calc
+# calc whit mod
+from mod.mod_mat.est import *
 from mod.mod_mat.val import *
+from os import system
+
+system("clear")
+system("echo 'bitch'\n")
 
 print("Hi, What's up")
 name = input("Enter your name: ")
-print(f"Hello {name}")
+print(f"Hello {name}\n")
+
+print("Option's")
+print("1) add\n2) red\n3) mul\n4) div")
+cho = ask_number("Give a option: ")
 
 
-
-num1 = ask_number("give me a first: ")
-num2 = ask_number("give me a second: ")
-
-def su(x, y):
-    add = x + y
-    return add
-
-val = su(num1, num2)
-print(val)
+op(cho)
